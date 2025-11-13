@@ -89,7 +89,3 @@ pip install numpy pandas scikit-learn nltk flask
 ## License
 
 This repository is provided for educational/demonstration purposes.
-
----
-If you want, I can also add a small `Makefile`/`ps1` helper to automate
-setup + training, or push the current branch to your GitHub remote.
